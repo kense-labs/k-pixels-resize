@@ -1,6 +1,6 @@
 package {
     name = "pixels_resize"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K1421 K 重采样 (图形与媒体 / 图像处理)"
